@@ -1,0 +1,127 @@
+@import url("./intranet-theme.css");
+
+/* ===== Reset ===== */
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  background: var(--ff-bg);
+  color: var(--ff-text);
+  line-height:1.5;
+}
+
+/* ===== Layout Container ===== */
+
+.ff-form-layout{
+  max-width: var(--ff-form-max-width);
+  margin: 40px auto;
+  padding: 0 var(--ff-spacing-md);
+}
+
+.ff-admin-layout{
+  max-width: var(--ff-admin-max-width);
+  margin: 30px auto;
+  padding: 0 var(--ff-spacing-md);
+}
+
+/* ===== Card ===== */
+
+.ff-card{
+  background: var(--ff-surface);
+  border:1px solid var(--ff-line);
+  border-radius: var(--ff-radius-lg);
+  padding: var(--ff-spacing-lg);
+  box-shadow: var(--ff-shadow);
+}
+
+/* ===== Headings ===== */
+
+h1{
+  font-size: 22px;
+  margin:0 0 var(--ff-spacing-sm);
+}
+
+.ff-muted{
+  color: var(--ff-muted);
+  font-size:14px;
+}
+
+/* ===== Grid ===== */
+
+.ff-grid{
+  display:grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: var(--ff-spacing-md);
+}
+
+@media(max-width:760px){
+  .ff-grid{ grid-template-columns:1fr; }
+}
+
+/* ===== Inputs ===== */
+
+.ff-field{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.ff-input,
+.ff-select{
+  padding:12px;
+  border-radius: var(--ff-radius-md);
+  border:1px solid var(--ff-line);
+  background: var(--ff-surface-soft);
+  color: var(--ff-text);
+  font-size:14px;
+}
+
+.ff-input:focus,
+.ff-select:focus{
+  border-color: var(--ff-accent);
+  outline:none;
+  box-shadow: 0 0 0 3px rgba(180,35,40,.15);
+}
+
+/* ===== Buttons ===== */
+
+.ff-btn{
+  padding:10px 16px;
+  border-radius: var(--ff-radius-md);
+  border:1px solid var(--ff-line);
+  background: var(--ff-surface-soft);
+  color: var(--ff-text);
+  font-weight:600;
+  cursor:pointer;
+}
+
+.ff-btn--primary{
+  background: var(--ff-accent);
+  border:none;
+  color:white;
+}
+
+.ff-btn--primary:hover{
+  background: var(--ff-accent-hover);
+}
+
+/* ===== Table (für Verwaltung) ===== */
+
+.ff-table{
+  width:100%;
+  border-collapse: collapse;
+}
+
+.ff-table th,
+.ff-table td{
+  padding:12px;
+  border-bottom:1px solid var(--ff-line);
+  text-align:left;
+}
+
+.ff-table th{
+  color: var(--ff-muted);
+  font-weight:600;
+  font-size:13px;
+}
