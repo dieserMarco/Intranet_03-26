@@ -1,0 +1,51 @@
+/* resources/intranet-theme.css */
+
+:root{
+  /* ===== Farben ===== */
+  --ff-bg: #0f1115;
+  --ff-surface: #161a21;
+  --ff-surface-soft: #1d222b;
+
+  --ff-text: #e6e9ef;
+  --ff-muted: #9aa3b2;
+
+  --ff-line: #2a2f39;
+
+  /* Accent (Feuerwehr modern) */
+  --ff-accent: #b42328;
+  --ff-accent-hover: #991f23;
+
+  --ff-success: #2e8b57;
+  --ff-danger: #c0392b;
+
+  /* ===== Formfaktoren ===== */
+  --ff-radius-lg: 18px;
+  --ff-radius-md: 12px;
+  --ff-radius-sm: 8px;
+
+  --ff-shadow: 0 10px 30px rgba(0,0,0,.35);
+
+  /* ===== Layout ===== */
+  --ff-form-max-width: 960px;
+  --ff-admin-max-width: 1400px;
+
+  --ff-spacing-xs: 6px;
+  --ff-spacing-sm: 10px;
+  --ff-spacing-md: 16px;
+  --ff-spacing-lg: 24px;
+  --ff-spacing-xl: 40px;
+}
+
+/* Light Mode */
+[data-theme="light"]{
+  --ff-bg: #f4f6f9;
+  --ff-surface: #ffffff;
+  --ff-surface-soft: #f1f3f6;
+
+  --ff-text: #1e232b;
+  --ff-muted: #5c6573;
+
+  --ff-line: #d9dde4;
+
+  --ff-shadow: 0 8px 25px rgba(20,30,50,.12);
+}
